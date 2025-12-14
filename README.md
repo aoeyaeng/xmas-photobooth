@@ -8,6 +8,7 @@
 
 คลิกที่ลิงก์ด้านล่างเพื่อเข้าสู่ Photobooth และเริ่มใช้งานได้ทันที:
 
+https://xmas-photobooth.vercel.app/
 
 ---
 
@@ -38,4 +39,4 @@
 ## 🧑‍💻 ผู้พัฒนา
 
 โปรเจกต์นี้สร้างขึ้นโดย Sirikorn Chaowacharoen
-* GitHub: 
+* GitHub: https://github.com/aoeyaeng/xmas-photobooth.git
