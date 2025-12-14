@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📸 Aoeyaeng Christmas Photobooth App 💖</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="main-app-container">
+        
+        <h1>Christmas Photobooth Time! 🎄🦌</h1>
+        
+        <div id="photobooth-container">
+            <video id="webcam-video" autoplay playsinline muted></video>
+            
+            <canvas id="main-canvas" width="1200" height="1500"></canvas>
+            
+            <div id="countdown-overlay" style="display: none;">
+                <span id="countdown-number">3</span>
+            </div>
+            
+            <input type="file" id="image-upload-input" accept="image/*" style="display: none;">
+        </div>
+
+        <div id="controls-main">
+            <button id="capture-btn" class="main-action-btn">
+                <img src="assets/btn_capture.png" alt="Snap It!">
+            </button>
+            
+            <button id="upload-file-btn" class="main-action-btn">
+                <img src="assets/btn_upload_file.png" alt="Upload File">
+            </button>
+            
+            <button id="retry-btn" class="main-action-btn" style="display: none;">
+                <img src="assets/btn_retry.png" alt="Retry">
+            </button>
+            
+            <button id="download-btn" class="main-action-btn" style="display: none;">
+                <img src="assets/btn_download.png" alt="Download">
+            </button>
+        </div>
+        
+        <div id="sticker-palette">
+            <h3>✨ STICKER PALETTE</h3>
+            <p id="sticker-instruction">CLICK TO ADD, YOU CAN DECORATE FREELY<3</p>
+
+            <img src="assets/sticker_hat.png" class="sticker-item" data-name="hat" alt="Santa Hat">
+            <img src="assets/sticker_glasses.png" class="sticker-item" data-name="glasses" alt="Glasses">
+        </div>
+
+    </div>
+    
+    <div id="sticker-control-panel" style="display: none;">
+        <h3>แก้ไขสติกเกอร์</h3>
+        <button id="delete-sticker-btn">🗑️ ลบ</button>
+        
+        <p>ปรับขนาด (Scale):</p>
+        <button id="scale-down-btn">➖ เล็ก</button>
+        <button id="scale-up-btn">➕ ใหญ่</button>
+        
+        <p>หมุน (Rotate):</p>
+        <button id="rotate-left-btn">↺ ซ้าย</button>
+        <button id="rotate-right-btn">↻ ขวา</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
